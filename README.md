@@ -1,54 +1,90 @@
-# AI Powered Automated Claims Processing (ClaimTrackr)
+# ClaimTrackr  
+### AI Powered Automated Insurance Claims Processing System
 
-## Problem Statement: 
-- Time-consuming and Error-prone Insurance Claim Processes
-- Efficient and accurate insurance claim processing is vital in the finance and banking industry. It impacts customer satisfaction, operational costs, and regulatory compliance. 
-However, this task is often hindered by complexity and vast amounts of data, making it time-consuming and prone to errors. This tool provides a solution by simplifying and automating insurance claim processing.
+## Problem Statement
+Insurance claim processing is often time-consuming, complex, and prone to human error due to large volumes of documents and strict policy validation rules. Inefficient claim handling impacts customer satisfaction, operational costs, and regulatory compliance.
 
-## Context
-Leveraging the power of machine learning, natural language & Gen AI, this tool automates the traditionally manual insurance claim processing procedure. 
-•	Implementation of AI and Generative AI will enhance data analysis and predictive capabilities
-•	AI will provide deeper insights, improve accuracy, and streamline reporting processes
-•	Predictive features will enable proactive decision-making based on anticipated impact fluctuations.
+**ClaimTrackr** addresses this challenge by automating insurance claim processing using Artificial Intelligence, Natural Language Processing (NLP), and Generative AI.
+
+---
+
+## Overview
+ClaimTrackr is an AI-powered system designed to automate the end-to-end insurance claim processing workflow. It analyzes policy documents, medical records, and claim details to determine claim validity and generate detailed decision reports. The system also includes a chatbot interface to assist users with claim-related queries.
+
+---
 
 ## Objectives
-Develop a chatbot using AI to assist the process of claim processing, and approval.
-•	Real-time Support: Offer an executive summary of the claims, and also provide whether the claims are valid or not.
-•	Educational Resource: Share knowledge on membership handbooks
+- Automate insurance claim validation and approval workflows  
+- Reduce manual intervention and processing time  
+- Generate executive summaries and claim decisions using AI  
+- Assist users with policy-related queries through an AI chatbot  
 
-![image](https://github.com/user-attachments/assets/b480145b-851d-44c4-84a3-b106b7136596)
+---
 
-## How it works
-Leveraging the power of artificial intelligence and machine learning, ClaimTrackr automates the traditionally manual insurance claim processing procedure. Here’s a comparison of the time required for each task with and without ClaimTrackr Flow:
- 
-![image](https://github.com/user-attachments/assets/6a952a83-acfc-4110-9f2a-2e66aad049e3)
+## How It Works
+1. **Data Ingestion**  
+   ClaimTrackr ingests policy handbooks, medical records, claimant details, and historical claim data.
 
-## Key Inputs
-For this particular project, we would need the below key inputs:
-•	Medical Insurance Company’s handbook & necessary documents
-•	Previous Claim details
-•	Claimant (Policy Holder) details – Personal, Medical records, and bills (if any)
+2. **Embedding & Semantic Analysis**  
+   Textual documents are converted into vector embeddings to enable semantic comparison between claims and policy rules.
+
+3. **Claim Evaluation & Reporting**  
+   A Large Language Model (LLM) evaluates the claim context and generates a detailed report including claim validity, reasoning, and settlement recommendations.
+
+4. **Final Output Generation**  
+   Parsed insights are structured into a final report indicating whether the claim is approved or rejected, along with justification.
+
+---
 
 ## Architecture
-  
-![image](https://github.com/user-attachments/assets/0d269565-1555-4911-a0d3-36ecec431415)
+> Data Sources → Document Processing → Embedding Generation → Vector Database → LLM Evaluation → Claim Decision Report
 
-Step 1: Data Collection and Exploratory Data Analysis
-ClaimTrackr initiates the insurance claim processing by automatically collecting the relevant data such as customer records, external data sources, medical records, policyholder information, and government data, ensuring that all information is accurate and up to date. Once the data is validated, ClaimTrackr performs an automated EDA, revealing helpful insights within the gathered data. This step is pivotal in identifying patterns, anomalies, and historical trends that can greatly enhance the overall efficiency of the insurance claim processing procedure.
+*(Architecture diagrams can be added here)*
 
-Step 2: Embeddings Generation
-In this stage, textual data is converted into numerical embeddings using advanced techniques. These embeddings capture the semantic relationships within the data, enabling ClaimTrackr to retrieve and analyze information efficiently. The generated embeddings simplify claim information assessment against policy terms and conditions, medical records, and external data to determine claim validity and calculate settlement amounts.
+---
 
-Step 3: Query Execution and Report Generation
-Once a claim is prepared for processing, ClaimTrackr utilizes the OpenAI Language Model (LLM) to evaluate the insurance claim status. A detailed report is promptly generated in response to the user’s query, providing essential information about the claim, its assessment, and the proposed settlement. The report generation process is characterized by its high efficiency and consistency, guaranteeing the inclusion of all pertinent information.
-Furthermore, with the help of embeddings, the OpenAI LLM is capable of offering deep insights, conducting a thorough review to detect any potential signs of fraud, and providing actionable recommendations for the claim.
+## Key Inputs
+- Medical insurance policy handbook  
+- Claimant details (personal & medical records)  
+- Bills and supporting documents  
+- Historical insurance claim data  
 
-Step 4: Parsing and Final Output Generation
-After the report is generated by the LLM, ClaimTrackr employs a parsing technique to refine the report and extract useful insights. ClaimTrackr’s role in this phase involves delivering comprehensive, well-organized data that ultimately speeds up the approval process and reduces the time needed for claim settlement.
+---
 
-## Product Demo
+## Tech Stack
+- **Python**
+- **Machine Learning**
+- **Natural Language Processing (NLP)**
+- **Generative AI**
+- **OpenAI LLM**
+- **Vector Embeddings**
 
-![image](https://github.com/user-attachments/assets/e680e2f6-127c-4bee-9cef-d39b303c1a0e)
+---
 
- ## Product Report
-Final report is generated with the final verdict whether the Insurance claim was valid or rejected, rejection criterias were claimed amount vs allowed amount, name validations and disease validation under the Exclusion list of the medical handbook.
+## Features
+- Automated insurance claim validation  
+- Semantic comparison against policy rules  
+- AI-generated executive summaries  
+- Fraud detection insights  
+- Chatbot-based claim assistance  
+
+---
+
+## Outcome
+ClaimTrackr generates a final decision report indicating whether an insurance claim is **approved or rejected**, along with detailed validation reasoning such as:
+- Policy coverage checks  
+- Exclusion rule verification  
+- Claimed amount vs allowed amount analysis  
+
+---
+
+## Future Enhancements
+- Real-time claim status tracking  
+- Multi-policy and multi-insurer support  
+- UI dashboard for claim analytics  
+- Integration with insurance databases  
+
+---
+
+## Author
+**Sathwwik**
